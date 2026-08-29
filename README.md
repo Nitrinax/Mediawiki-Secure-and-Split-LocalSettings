@@ -58,7 +58,9 @@ The following extensions are optional and enable translation or additional featu
 * UniversalLanguageSelector
 * UserFunctions
 
-If you do not need them, delete the entries for these extensions in the `_Settings/Extensions.php` and `_Settings/Security/Permissions.php` files.
+If you do not need them, delete the entries for these extensions in the file `_Settings/Extensions.php` and the file `_Settings/Security/Permissions.php`.
+
+Also, delete the configuration files associated with these extensions in the `_Settings/Extensions` directory.
 
 5. VERY IMPORTANT -> Run the MediaWiki database update script so that the missing tables are created.
 
