@@ -71,6 +71,7 @@ Example: php -c php-local.ini maintenance/run.php update
 Example:
 
 #wfLoadExtension( 'AntiSpoof' );
+
 #require_once EXTENSIONS_SETTINGS_PATH . 'AntiSpoof.php';
 
 7. Once all steps have been successfully completed, your secured MediaWiki should be ready for use.
