@@ -51,4 +51,10 @@ $wgAbuseFilterActionRestrictions = [
     'tag'               => false,
 ];
 
+# Require users to have 'abusefilter-modify-restricted' to use protected variables (like user_unnamed_ip)
+$wgAbuseFilterProtectedVariables = [ 'user_unnamed_ip' ];
+
+# Limit maximum filters per wiki to prevent performance degradation
+$wgAbuseFilterMaxFilters = 100;
+
 ?>

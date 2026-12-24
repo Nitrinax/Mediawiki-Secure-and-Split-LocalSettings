@@ -33,8 +33,7 @@ wfLoadExtension( 'SpamBlacklist' );
 wfLoadExtension( 'TitleBlacklist' );
 
 # https://www.mediawiki.org/wiki/Extension:AntiSpoof
-#wfLoadExtension( 'AntiSpoof' );
-#curently bugged
+wfLoadExtension( 'AntiSpoof' );
 
 # https://www.mediawiki.org/wiki/Extension:ContributionCredits
 wfLoadExtension( 'ContributionCredits' );
@@ -48,31 +47,26 @@ wfLoadExtension( 'UserFunctions' );
 # https://www.mediawiki.org/wiki/Extension:Translate
 wfLoadExtension( 'Translate' );
 
+# must be loaded as the last extension
 # https://www.mediawiki.org/wiki/Extension:Moderation
-#wfLoadExtension( 'Moderation' );
-#curently bugged
+wfLoadExtension( 'Moderation' );
 
 define('EXTENSIONS_SETTINGS_PATH', __DIR__ . '/Extensions/');
 
-// foreach (glob(EXTENSIONS_SETTINGS_PATH . "*.php") as $filename) {
-//     require_once $filename;
-// }
-
 require_once EXTENSIONS_SETTINGS_PATH . 'AbuseFilter.php';
-#require_once EXTENSIONS_SETTINGS_PATH . 'AntiSpoof.php';
+require_once EXTENSIONS_SETTINGS_PATH . 'AntiSpoof.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'Cite.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'ConfirmEdit.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'ContributionCredits.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'ImageMap.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'InputBox.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'Lockdown.php';
-#require_once EXTENSIONS_SETTINGS_PATH . 'Moderation.php';
+require_once EXTENSIONS_SETTINGS_PATH . 'Moderation.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'ParserFunctions.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'SpamBlacklist.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'TitleBlacklist.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'Translate.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'UniversalLanguageSelector.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'UserFunctions.php';
-
 
 ?>

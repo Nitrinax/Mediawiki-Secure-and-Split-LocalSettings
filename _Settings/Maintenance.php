@@ -28,8 +28,8 @@ $wgSpecialPages['Userlogin'] = DisabledSpecialPage::getCallback(
 
 $wgGroupPermissions['*']['createaccount'] = false;
 $wgGroupPermissions['*']['login'] = false; 
-$wgGroupPermissions['sysop']['readonly2override'] = false;
-$wgGroupPermissions['sysop']['viewidsource'] = false;
+$wgGroupPermissions['sysop']['readonlyoverride'] = false;
+$wgGroupPermissions['sysop']['viewsourcetext '] = false;
 $wgGroupPermissions['sysop']['edit'] = false;
 $wgGroupPermissions['sysop']['delete'] = false;
 $wgGroupPermissions['sysop']['move'] = false;
@@ -44,7 +44,7 @@ $wgHooks['SkinTemplateNavigation::Universal'][] = function ( $skin, &$links ) {
     unset( $links['user-menu']['login'] );
     unset( $links['user-menu']['login-private'] );
     unset( $links['user-menu']['preferences'] );
-    unset( $links['user-menu']['watchlist '] );
+    unset( $links['user-menu']['watchlist'] );
     unset( $links['views']['edit'] );
     unset( $links['views']['submit'] );
     unset( $links['actions']['delete'] );

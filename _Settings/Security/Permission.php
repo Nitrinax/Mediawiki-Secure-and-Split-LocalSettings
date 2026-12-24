@@ -27,6 +27,7 @@ $wgGroupPermissions['user']['abusefilter-privatedetails'] = false;
 $wgGroupPermissions['user']['abusefilter-modify-restricted'] = false;
 $wgGroupPermissions['user']['abusefilter-revert'] = false;
 $wgGroupPermissions['user']['abusefilter-access-protected-vars'] = false;
+$wgGroupPermissions['user']['abusefilter-log-detail'] = false;
 $wgGroupPermissions['user']['abusefilter-protected-vars-log'] = false;
 $wgGroupPermissions['user']['createaccount'] = false;
 $wgGroupPermissions['user']['createpage'] = true;
@@ -58,6 +59,7 @@ $wgGroupPermissions['sysop']['move-rootuserpages'] = true;
 $wgGroupPermissions['sysop']['upload'] = true;
 $wgGroupPermissions['sysop']['purge'] = true;
 $wgGroupPermissions['sysop']['translate-messagereview'] = true;
+$wgGroupPermissions['sysop']['editalluserpages'] = true;
 
 # for Extension:ConfirmEdit
 $wgGroupPermissions['*']['skipcaptcha'] = false;

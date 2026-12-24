@@ -6,15 +6,12 @@
 
 define('SECURITY_INCLUDES_PATH', __DIR__ . '/Security/');
 
-// foreach (glob(SECURITY_INCLUDES_PATH . "*.php") as $filename) {
-//     require_once $filename;
-// }
-
 require_once SECURITY_INCLUDES_PATH . 'AccountAndLoginThrottles.php';
 require_once SECURITY_INCLUDES_PATH . 'AccountReputationAndAutoconfirmation.php';
 require_once SECURITY_INCLUDES_PATH . 'AnonymousAbuse.php';
 require_once SECURITY_INCLUDES_PATH . 'CacheSettings.php';
 require_once SECURITY_INCLUDES_PATH . 'CdnProxyAndIPSpoofing.php';
+require_once SECURITY_INCLUDES_PATH . 'ChangesTagHiding.php';
 require_once SECURITY_INCLUDES_PATH . 'CoreHardeningAndXssMitigation.php';
 require_once SECURITY_INCLUDES_PATH . 'DefaultUserOptions.php';
 require_once SECURITY_INCLUDES_PATH . 'EmailSpoofing.php';

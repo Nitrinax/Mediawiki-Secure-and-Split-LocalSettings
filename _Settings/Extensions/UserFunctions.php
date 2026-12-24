@@ -7,6 +7,6 @@ $wgUFEnabledPersonalDataFunctions = [
 	'ip'];
 
 # Enable user functions additionally in namespace "Main"
-$wgUFAllowedNamespaces[NS_MAIN] = true;
+$wgUFAllowedNamespaces[NS_MAIN] = false;
 
 ?>
