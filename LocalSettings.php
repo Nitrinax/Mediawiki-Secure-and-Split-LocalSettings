@@ -53,6 +53,9 @@ require_once SETTINGS_PATH . 'Skins.php';
 # extension
 require_once SETTINGS_PATH . 'Extensions.php';
 
+# parser
+require_once SETTINGS_PATH . 'Parser.php';
+
 # security settings 
 require_once SETTINGS_PATH . 'Security.php';
 
