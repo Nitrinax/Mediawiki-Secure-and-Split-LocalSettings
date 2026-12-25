@@ -20,7 +20,7 @@ $wgStrictFileExtensions = true;
 
 # Whitelist of allowed file types
 $wgFileExtensions = [
-    'png', 'jpg', 'jpeg', 'gif', 'pdf'
+    'png', 'jpg', 'jpeg', 'gif', 'ttf', 'otf', 'woff', 'woff2'
 ];
 
 # Whether to disable the upload system's checks for HTML/JavaScript. 

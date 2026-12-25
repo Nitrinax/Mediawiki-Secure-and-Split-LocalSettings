@@ -2,6 +2,7 @@
 
 # settings for https://www.mediawiki.org/wiki/Extension:Moderation
 
+# Configuration for automatic creation of temporary accounts on page save. This can be enabled to avoid exposing the IP addresses of casual editors who do not explicitly create an account. 
 $wgAutoCreateTempUser['enabled'] = false;
 
 # If set to false, then new edits are applied as usual (not sent to moderation).
