@@ -10,9 +10,7 @@ $wgEnableDnsBlacklist = false;
 # Increase autoblock duration
 $wgAutoblockExpiry = 86400;
 
-# Protect other users' user pages
-# By default, no group has the editalluserpages right.
-# So, if you want to restrict editing to administrators only, do the following:
+# When enabled, only users with the editalluserpages right may edit other users' user pages: this applies to the whole User namespace (including subpages), but not to user talk pages. 
 $wgRestrictUserPageEditing = true;
 
 ?>

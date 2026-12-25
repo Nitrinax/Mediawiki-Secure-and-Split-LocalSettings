@@ -26,4 +26,7 @@ $wgFileExtensions = [
 # Whether to disable the upload system's checks for HTML/JavaScript. 
 $wgDisableUploadScriptChecks = false;
 
+# This is a temporary feature flag which may be removed when chunked uploads are considered stable. See Phab:T74768.
+$wgEnableChunkedUploads = false;
+
 ?>
