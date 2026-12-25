@@ -26,6 +26,6 @@ $wgEditPageFrameOptions = 'SAMEORIGIN';
 $wgCookiePath = '/';
 
 # Set to an explicit domain on the login cookies, e.g. thissubdomain.mydomain.org or .mydomain.org for all your subdomains.
-#$wgCookieDomain = 'https://localhost';
+# $wgCookieDomain = 'https://localhost';
 
 ?>

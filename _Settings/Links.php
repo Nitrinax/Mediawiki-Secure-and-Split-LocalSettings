@@ -4,6 +4,6 @@
 $wgCapitalLinks = false;
 
 # Per namespace configuration for $wgCapitalLinks.
-#$wgCapitalLinkOverrides[ NS_FILE ] = false;
+# $wgCapitalLinkOverrides[ NS_FILE ] = false;
 
 ?>

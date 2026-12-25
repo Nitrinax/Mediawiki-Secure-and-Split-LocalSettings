@@ -4,9 +4,9 @@
 
 $wgGroupPermissions['author']['read'] = true;
 $wgGroupPermissions['author']['edit'] = true;
-// translator and translateadmin are created by Extension:Translate
+# translator and translateadmin are created by Extension:Translate
 
-// Define custom namespace constants (value freely selectable starting at 3000 upto 4999)
+# Define custom namespace constants (value freely selectable starting at 3000 upto 4999)
 define("NS_AUTHOR", 4000);
 define("NS_AUTHOR_TALK", 4001);
 define("NS_TRANSLATOR", 4100);
@@ -16,7 +16,7 @@ define("NS_TRANSLATEADMIN_TALK", 4201);
 define("NS_ADMIN", 4900);
 define("NS_ADMIN_TALK", 4901);
 
-// Define namespace names
+# Define namespace names
 $wgExtraNamespaces[NS_AUTHOR] = "Author";
 $wgExtraNamespaces[NS_AUTHOR_TALK] = "Author_Discussion";
 $wgExtraNamespaces[NS_TRANSLATOR] = "Translator";
@@ -26,7 +26,7 @@ $wgExtraNamespaces[NS_TRANSLATEADMIN_TALK] = "Translateadmin_Discussion";
 $wgExtraNamespaces[NS_ADMIN] = "Admin";
 $wgExtraNamespaces[NS_ADMIN_TALK] = "Admin_Discussion";
 
-// In this example, ONLY members of the "sysop" and "user" groups are allowed access
+# In this example, ONLY members of the "sysop" and "user" groups are allowed access
 $wgNamespacePermissionLockdown[NS_AUTHOR]['read'] = [ 'author', 'sysop' ];
 $wgNamespacePermissionLockdown[NS_AUTHOR_TALK]['read'] = [ 'author', 'sysop' ];
 $wgNamespacePermissionLockdown[NS_TRANSLATOR]['read'] = [ 'translator', 'sysop' ];
@@ -36,7 +36,7 @@ $wgNamespacePermissionLockdown[NS_TRANSLATEADMIN_TALK]['read'] = [ 'translationa
 $wgNamespacePermissionLockdown[NS_ADMIN]['read'] = [ 'sysop' ];
 $wgNamespacePermissionLockdown[NS_ADMIN_TALK]['read'] = [ 'sysop' ];
 
-// Optional: Also block editing for everyone else
+# Optional: Also block editing for everyone else
 $wgNamespacePermissionLockdown[NS_AUTHOR]['edit'] = [ 'sysop', 'author' ];
 $wgNamespacePermissionLockdown[NS_AUTHOR_TALK]['edit'] = [ 'sysop', 'author' ];
 $wgNamespacePermissionLockdown[NS_TRANSLATOR]['edit'] = [ 'translator', 'sysop' ];
@@ -46,7 +46,7 @@ $wgNamespacePermissionLockdown[NS_TRANSLATEADMIN_TALK]['edit'] = [ 'translationa
 $wgNamespacePermissionLockdown[NS_ADMIN]['edit'] = [ 'sysop' ];
 $wgNamespacePermissionLockdown[NS_ADMIN_TALK]['edit'] = [ 'sysop' ];
 
-// prevents pages from these namespaces from being transcluded as templates
+# prevents pages from these namespaces from being transcluded as templates
 $wgNonincludableNamespaces[] = NS_AUTHOR;
 $wgNonincludableNamespaces[] = NS_AUTHOR_TALK;
 $wgNonincludableNamespaces[] = NS_TRANSLATOR;
@@ -62,7 +62,7 @@ $wgNamespacePermissionLockdown[NS_CATEGORY]['read'] = ['user'];
 
 # Special pages that must be accessible to everyone (including anonymous users)
 $wgSpecialPageLockdown['Userlogin'] = [ '*'];
-#$wgSpecialPageLockdown['Confirmemail'] = [ '*', 'user' ];
+# $wgSpecialPageLockdown['Confirmemail'] = [ '*', 'user' ];
 
 # ---- Special pages that should be visible to logged-in users (alias coverage) ----
 # (The catch-all rule alone is insufficient here, as aliases are not automatically captured)

@@ -25,5 +25,4 @@ $wgPasswordPolicy['policies']['default']['PasswordNotInCommonList'] = [
     'suggestChangeOnLogin' => true,
 ];
 
-
 ?>

@@ -15,13 +15,13 @@
 ########################################################################################################################
 
 # Works without rewrite rules and is active by default
-#$wgArticlePath = $wgScriptPath . '/index.php?title=$1';
+# $wgArticlePath = $wgScriptPath . '/index.php?title=$1';
 
 # Usually works without extra rewrite rules if $wgUsePathInfo = true;
-#$wgArticlePath = $wgScriptPath . '/index.php/$1';
+# $wgArticlePath = $wgScriptPath . '/index.php/$1';
 
 # OR when using mod_rewrite (.htaccess):
-#$wgArticlePath = ($wgScriptPath === '' ? '/wikifolder' : $wgScriptPath) . '/$1'
+# $wgArticlePath = ($wgScriptPath === '' ? '/wikifolder' : $wgScriptPath) . '/$1'
 
 ########################################################################################################################
 ### END $wgArticlePath
@@ -37,27 +37,27 @@ $wgUploadPath = "{$wgScriptPath}/uploads";
 $wgResourceBasePath = $wgScriptPath;
 
 # The URL of index.php, relative to the web document root. 
-#$wgScript =
+# $wgScript =
 
 # The URL of the skins directory.
-#$wgStylePath = "";
+# $wgStylePath = "";
 
 # The file system path to the skins directory.
-#$wgStyleDirectory = "";
+# $wgStyleDirectory = "";
 
 # The base URL path for thumbnails, to be used by thumb_handler.php
-#$wgThumbPath = "";
+# $wgThumbPath = "";
 
 # The URL path to rest.php.
-#$wgRestPath = "";
+# $wgRestPath = "";
 
 # Explicitly declared "path" for cookies at the cookie domain
-#$wgCookiePath = "";
+# $wgCookiePath = "";
 
 # Directory where the cached pages will be saved when using server-side caching.
-#$wgFileCacheDirectory = "";
+# $wgFileCacheDirectory = "";
 
 # The local filesystem path to a temporary directory. 
-#$wgTmpDirectory = "";
+# $wgTmpDirectory = "";
 
 ?>

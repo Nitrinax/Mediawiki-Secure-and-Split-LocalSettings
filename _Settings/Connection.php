@@ -2,9 +2,9 @@
 
 define('CONNECTION_SETTINGS_PATH', __DIR__ . '/Connection/');
 
-// Load the corresponding configuration file using require_once.
+# Load the corresponding configuration file using require_once.
 if ($isLocal) {
-    // Loads the local database and server settings
+    # Loads the local database and server settings
     require_once CONNECTION_SETTINGS_PATH . 'Server/Localhost.php';
     require_once CONNECTION_SETTINGS_PATH . 'Database/Localhost.php';
     require_once CONNECTION_SETTINGS_PATH . 'Provider/Localhost.php';
@@ -13,7 +13,7 @@ if ($isLocal) {
     require_once CONNECTION_SETTINGS_PATH . 'Email/Localhost.php';
     require_once CONNECTION_SETTINGS_PATH . 'Tools/Localhost.php';
 } else {
-    // Loads the production settings for the live server
+    # Loads the production settings for the live server
     require_once CONNECTION_SETTINGS_PATH . 'Server/YourProviderName.php';
     require_once CONNECTION_SETTINGS_PATH . 'Database/YourProviderName.php';
     require_once CONNECTION_SETTINGS_PATH . 'Provider/YourProviderName.php';

@@ -61,12 +61,12 @@ require_once EXTENSIONS_SETTINGS_PATH . 'ContributionCredits.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'ImageMap.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'InputBox.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'Lockdown.php';
-require_once EXTENSIONS_SETTINGS_PATH . 'Moderation.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'ParserFunctions.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'SpamBlacklist.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'TitleBlacklist.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'Translate.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'UniversalLanguageSelector.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'UserFunctions.php';
+require_once EXTENSIONS_SETTINGS_PATH . 'Moderation.php';
 
 ?>

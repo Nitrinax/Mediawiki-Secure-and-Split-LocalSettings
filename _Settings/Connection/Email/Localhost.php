@@ -7,6 +7,6 @@ $wgPasswordSender = "noreply@yourdomain.de";
 $wgEmergencyContact = "admin@example.org";
 
 # To send emails (email confirmations, notifications, Special:Emailuser), you should use a third party email provider and allow MediaWiki to send email with it through SMTP. 
-// $wgSMTP = [];
+# $wgSMTP = [];
 
 ?>

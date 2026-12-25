@@ -40,13 +40,13 @@ $wgPageTranslationNamespace = 1198;
 # Globally disable translation into all languages
 $wgTranslateDisabledTargetLanguages = [
 	'*' => [
-		// Blanket disable for all languages ('*') with a reason
+		# Blanket disable for all languages ('*') with a reason
 		'*' => 'Translation into this language is disabled for this wiki.',
 	]
 ];
 
 # Remove the restriction for following languages
-# unset( $wgTranslateDisabledTargetLanguages['*']['en'] ); // is used as base language
+# unset( $wgTranslateDisabledTargetLanguages['*']['en'] ); # is used as base language
 unset( $wgTranslateDisabledTargetLanguages['*']['de'] );
 
 ?>

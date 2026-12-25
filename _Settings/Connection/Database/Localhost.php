@@ -1,10 +1,16 @@
 <?php
 
-# MySQL table options to use during installation or update. 
-$wgDBTableOptions = "ENGINE=InnoDB, DEFAULT CHARSET=binary";
+# Database host name or IP address. 
+$wgDBserver = "localhost";
 
 # Name of the database used by current installation of MediaWiki. 
 $wgDBname = "Your wiki db name";
+
+# Database username
+$wgDBuser = "Your wiki db user";
+
+# The password for $wgDBuser
+$wgDBpassword = "Your wiki db user passwd";
 
 # Type of database. 
 $wgDBtype = "mysql";
@@ -12,33 +18,14 @@ $wgDBtype = "mysql";
 # Table name prefix. This should be alphanumeric, contain neither spaces nor hyphens, and end in "_".
 $wgDBprefix = "";
 
-$wgDBssl = false;
+# Whether to use SSL in DB connection. 
+$wgDBssl = true;
 
-$wgDBservers = [
-    [
-        //'host' => "127.0.0.1",
-        'host' => "localhost",
-        'dbname' => $wgDBname,
-        'user' => "Your wiki db user",
-        'password' => "Your wiki db user passwd",
-        'type' => "mysql",
+# Whether to use compression in DB connection. 
+$wgDBcompress = true;
 
-        'ssl' => true,
-
-        // addition ssl certs if needed
-        //'sslCAFile' => dirname(__DIR__, 6) . '/conf/certs/client-key.pem',
-        //'sslCertPath' => dirname(__DIR__, 6) . '/conf/certs/client-cert.pem',
-        //'sslCAFile' => dirname(__DIR__, 6) . '/conf/certs/ca.pem',
-        //'sslCAPath' => dirname(__DIR__, 6) . '/conf/certs',
-        
-        'driverFlags' => [
-            MYSQLI_OPT_SSL_VERIFY_SERVER_CERT => false
-        ],
-
-        'flags' => DBO_DEFAULT | MYSQLI_CLIENT_SSL,
-        'load' => 1,
-    ],
-];
+# MySQL table options to use during installation or update. 
+$wgDBTableOptions = "ENGINE=InnoDB, DEFAULT CHARSET=binary";
 
 # Shared database table
 # This has no effect unless $wgSharedDB is also set.

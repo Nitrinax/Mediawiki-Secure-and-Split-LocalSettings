@@ -34,7 +34,7 @@ $wgCookieSameSite = "Lax";
 ############################################################
 
 # debug
-// $wgDebugDumpSql = true;
+# $wgDebugDumpSql = true;
 $wgShowExceptionDetails = true;
 
 $wgShowDebug = true;

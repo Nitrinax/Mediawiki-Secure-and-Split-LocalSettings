@@ -21,8 +21,8 @@ $wgCaptchaTriggersOnNamespace[NS_PROJECT]['edit'] = true;
 # When using the badlogin or badloginperuser triggers, the following configuration variables control how many failed login attempts
 # per-IP and per-user are allowed before a CAPTCHA is required, and how long it takes until the CAPTCHA requirement expires: 
 $wgCaptchaBadLoginAttempts = 3;
-$wgCaptchaBadLoginExpiration = 300; // 300 seconds = 5 minutes
+$wgCaptchaBadLoginExpiration = 300; # 300 seconds = 5 minutes
 $wgCaptchaBadLoginPerUserAttempts = 20;
-$wgCaptchaBadLoginPerUserExpiration = 600; // 600 seconds = 10 minutes
+$wgCaptchaBadLoginPerUserExpiration = 600; # 600 seconds = 10 minutes
 
 ?>

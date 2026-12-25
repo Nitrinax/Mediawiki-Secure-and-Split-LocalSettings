@@ -1,7 +1,7 @@
 <?php
 
 # The base URL for uploaded images if shared upload directory isn't to be used
-#$wgUploadBaseUrl = "";
+# $wgUploadBaseUrl = "";
 
 # The URL paths to the logo.  Make sure you change this from the default,
 # or else you'll overwrite your logo when you upgrade!
@@ -12,10 +12,10 @@ $wgLogos = [
 ];
 
 # URLs for HD versions of the site logo
-// $wgLogoHD = [
-// 	"1.5x" => "path/to/1.5x_version.png",
-// 	"2x" => "path/to/2x_version.png"
-// ];
+# $wgLogoHD = [
+# 	"1.5x" => "path/to/1.5x_version.png",
+# 	"2x" => "path/to/2x_version.png"
+# ];
 
 # The URL of the site favicon.
 $wgFavicon = "$wgResourceBasePath/resources/images/change-your-favicon.png";
