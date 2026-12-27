@@ -5,6 +5,6 @@
 ############################################################
 
 # Number of edits until autoconfirmed
-$wgAutoConfirmCount = 50;
+$wgAutoConfirmCount = 20;
 
 ?>
