@@ -46,7 +46,7 @@ $wgTranslateDisabledTargetLanguages = [
 ];
 
 # Remove the restriction for following languages
-# unset( $wgTranslateDisabledTargetLanguages['*']['en'] ); # is used as base language
+unset( $wgTranslateDisabledTargetLanguages['*']['en'] );
 unset( $wgTranslateDisabledTargetLanguages['*']['de'] );
 
 ?>
