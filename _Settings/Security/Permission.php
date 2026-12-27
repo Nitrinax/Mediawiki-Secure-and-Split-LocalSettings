@@ -13,6 +13,7 @@ $wgGroupPermissions['*']['abusefilter-view'] = false;
 $wgGroupPermissions['*']['createpage'] = false;
 $wgGroupPermissions['*']['createtalk'] = false;
 $wgGroupPermissions['*']['createaccount'] = false;
+$wgGroupPermissions['*']['autocreateaccount'] = false;
 $wgGroupPermissions['*']['edit'] = false;
 $wgGroupPermissions['*']['lookupuser'] = false;
 $wgGroupPermissions['*']['upload'] = false;
