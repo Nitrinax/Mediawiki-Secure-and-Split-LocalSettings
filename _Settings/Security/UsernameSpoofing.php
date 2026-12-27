@@ -5,6 +5,6 @@
 ############################################################
 
 # Additional invalid characters for usernames
-$wgInvalidUsernameCharacters = "@#%";
+$wgInvalidUsernameCharacters = '@:>=#€'; 
 
 ?>
