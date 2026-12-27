@@ -59,6 +59,7 @@ $wgNonincludableNamespaces[] = NS_ADMIN_TALK;
 # Prevents users who are not logged 
 $wgNamespacePermissionLockdown[NS_TEMPLATE]['read'] = ['user'];
 $wgNamespacePermissionLockdown[NS_CATEGORY]['read'] = ['user'];
+$wgNamespacePermissionLockdown[NS_MEDIAWIKI]['read'] = ['user'];
 
 # Special pages that must be accessible to everyone (including anonymous users)
 $wgSpecialPageLockdown['Userlogin'] = [ '*'];
