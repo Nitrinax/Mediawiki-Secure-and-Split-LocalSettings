@@ -1,0 +1,10 @@
+<Files "LocalSettings.php">
+    Require all denied
+</Files>
+
+<FilesMatch "\.(php~|php\.bak|inc|sql|conf|ini)$">
+    Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteRule ^(maintenance|includes|languages|serialized|tests|vendor)/ - [F,L]
