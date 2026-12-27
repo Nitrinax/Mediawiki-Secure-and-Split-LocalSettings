@@ -23,6 +23,9 @@ wfLoadExtension( 'InputBox' );
 # https://www.mediawiki.org/wiki/Extension:Lockdown
 wfLoadExtension( 'Lockdown' );
 
+# https://www.mediawiki.org/wiki/Extension:NtrnxXmlNodeRemover
+wfLoadExtension( 'NtrnxXmlNodeRemover' );
+
 # https://www.mediawiki.org/wiki/Extension:ParserFunctions
 wfLoadExtension( 'ParserFunctions' );
 
@@ -61,6 +64,7 @@ require_once EXTENSIONS_SETTINGS_PATH . 'ContributionCredits.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'ImageMap.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'InputBox.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'Lockdown.php';
+require_once EXTENSIONS_SETTINGS_PATH . 'NtrnxXmlNodeRemover.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'ParserFunctions.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'SpamBlacklist.php';
 require_once EXTENSIONS_SETTINGS_PATH . 'TitleBlacklist.php';

@@ -1,0 +1,8 @@
+{
+    "@metadata": {
+        "authors": ["Nitrinax"]
+    },
+    "ntrnxxmlnoderemover-desc": "{{desc|name=NtrnxXmlNodeRemover|url=https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:NtrnxXmlNodeRemover}}",
+    "ntrnxxmlnoderemover-config-reason": "Description of the {{phpi|$wgNtrnxRemoveSourcecodeViewReasonGroupNode}} configuration variable.",
+    "ntrnxxmlnoderemover-config-template": "Description of the {{phpi|$wgNtrnxRemoveSourcecodeViewTemplateGroupNode}} configuration variable."
+}

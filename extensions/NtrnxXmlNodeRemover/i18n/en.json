@@ -1,0 +1,8 @@
+{
+    "@metadata": {
+        "authors": ["Nitrinax"]
+    },
+    "ntrnxxmlnoderemover-desc": "Removes selected DOM nodes (permissions-errors, templatesUsed) from the edit view for anonymous users.",
+    "ntrnxxmlnoderemover-config-reason": "Removes the block containing permission errors for anonymous users in the edit view.",
+    "ntrnxxmlnoderemover-config-template": "Removes the 'templatesUsed' block for anonymous users in the edit view."
+}

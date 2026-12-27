@@ -1,0 +1,31 @@
+{
+    "name": "NtrnxXmlNodeRemover",
+    "author": [ "Nitrinax" ],
+    "url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:NtrnxXmlNodeRemover",
+    "descriptionmsg": "ntrnxxmlnoderemover-desc",
+    "license-name": "GPL-2.0-or-later",
+    "type": "other",
+    "requires": {
+        "MediaWiki": ">= 1.47.0"
+    },
+    "config": {
+        "NtrnxRemoveSourcecodeViewReasonGroupNode": {
+            "description": "ntrnxxmlnoderemover-config-reason",
+            "value": true
+        },
+        "NtrnxRemoveSourcecodeViewTemplateGroupNode": {
+            "description": "ntrnxxmlnoderemover-config-template",
+            "value": true
+        }
+    },
+    "MessagesDirs": {
+        "NtrnxXmlNodeRemover": [ "i18n" ]
+    },
+    "AutoloadNamespaces": {
+        "Ntrnx\\XmlNodeRemover\\": "includes/"
+    },
+    "Hooks": {
+        "BeforePageDisplay": "Ntrnx\\XmlNodeRemover\\Hooks::onBeforePageDisplay"
+    },
+    "manifest_version": 2
+}

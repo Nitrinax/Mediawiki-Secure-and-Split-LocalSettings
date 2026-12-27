@@ -1,0 +1,8 @@
+{
+        "@metadata": {
+                "authors": ["Nitrinax"]
+        },
+        "ntrnxxmlnoderemover-desc": "Entfernt ausgewählte DOM-Knoten (permissions-errors, templatesUsed) aus der Bearbeitungsansicht für anonyme Benutzer.",
+        "ntrnxxmlnoderemover-config-reason": "Entfernt den permissions-errors-Block für anonyme Benutzer in der Bearbeitungsansicht.",
+        "ntrnxxmlnoderemover-config-template": "Entfernt den templatesUsed-Block für anonyme Benutzer in der Bearbeitungsansicht."
+}
