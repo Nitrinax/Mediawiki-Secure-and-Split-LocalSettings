@@ -95,7 +95,4 @@ $wgSpecialPageLockdown['Whatlinkshere'] = [ 'user' ];
 # Special pages accessible ONLY to admins
 $wgSpecialPageLockdown['CreateAccount'] = [ 'sysop' ];
 
-# all other special pages for users only
-$wgSpecialPageLockdown[] = [ 'user' ];
-
 ?>
